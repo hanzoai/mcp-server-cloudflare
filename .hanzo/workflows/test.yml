@@ -10,7 +10,7 @@ env:
 jobs:
   test:
     name: Test & Check
-    runs-on: hanzo-build-linux-amd64
+    runs-on: linux-amd64
     permissions:
       contents: read
     timeout-minutes: 10
